@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Fest</title>
+    <link rel="stylesheet" href="project1style.css">
+</head>
+
+<body>
+
+    <h1>WELCOME TO COLLEGE FEST 2026</h1>
+
+    <p>Celebrate Talent, Creativity and Innovation!</p>
+
+    
+
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#register">Register</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+
+
+
+    <div id="home">
+
+        <h2>About Our Fest</h2>
+
+        <p>
+            Welcome to our annual college fest.
+            Participate in exciting events and showcase your talent!
+        </p>
+
+    </div>
+
+
+    
+    <div id="events">
+
+        <h2>Our Events</h2>
+
+        <h3>Dance Competition</h3>
+        <p>Show your dancing skills.</p>
+
+        <h3>Singing Competition</h3>
+        <p>Show your singing talent.</p>
+
+        <h3>Coding Competition</h3>
+        <p>Test your programming skills.</p>
+
+    </div>
+
+
+    
+
+    <div id="register">
+
+        <h2>Event Registration</h2>
+
+        <form>
+
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" id="email">
+
+            <br><br>
+
+            <label>Phone:</label>
+            <input type="number" id="phone">
+
+            <br><br>
+
+            <label>Select Event:</label>
+
+            <select id="event">
+                <option>Dance</option>
+                <option>Singing</option>
+                <option>Coding</option>
+            </select>
+
+            <br><br>
+
+            <button type="button" onclick="register()">
+                Submit
+            </button>
+
+        </form>
+
+        <p id="result"></p>
+
+    </div>
+
+
+     <div id="gallery">
+
+        
+        <h2>Event Gallery</h2>
+
+        <p>Our college fest memories!</p>
+
+        <img src="images/fest1.jpg.jpg" width="500">
+       
+        <img src="images/fest2.jpg.jpg" width="500">
+
+    </div>
+
+
+     <div id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: collegefest@gmail.com</p>
+
+        <p>Phone: 9876543210</p>
+
+    </div>
+
+
+    <script src="project1JS.js"></script>
+
+</body>
+</html>

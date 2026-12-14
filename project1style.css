@@ -1,0 +1,94 @@
+/* Body */
+
+body {
+    background-color: #f4f0ff;
+    font-family: Arial;
+    margin: 0;
+}
+
+
+/* Main Heading */
+
+h1 {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 0;
+}
+
+
+/* Paragraph */
+
+p {
+    text-align: center;
+    font-size: 16px;
+}
+
+
+/* Navigation Links */
+
+a {
+    background-color: purple;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+}
+
+
+/* All Sections */
+
+div {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+
+/* Section Headings */
+
+h2 {
+    color: purple;
+    text-align: center;
+}
+
+
+/* Registration Form */
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+
+/* Button */
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Gallery Images */
+
+img {
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+}
+
+
+/* Contact Section */
+
+#contact {
+    text-align: center;
+}
